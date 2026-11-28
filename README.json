@@ -856,7 +856,7 @@
             "open_issues": 103,
             "owner": "chiraggude",
             "repo": "awesome-laravel",
-            "stars": 13140,
+            "stars": 13139,
             "topics": [
               "awesome",
               "laravel",
@@ -895,7 +895,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:56:08.282Z",
+    "last_updated": "2026-11-28T22:24:44.160Z",
     "original_repository_info": {
       "archived": false,
       "description": "👋 START HERE! A curated list of Laravel Zero libraries, resources and projects",
