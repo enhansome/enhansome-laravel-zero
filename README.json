@@ -15,7 +15,7 @@
             "id": 174921589,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-11-30T21:09:45Z",
+            "last_commit": "2026-12-01T21:21:36Z",
             "open_issues": 0,
             "owner": "guanguans",
             "repo": "music-dl",
@@ -856,7 +856,7 @@
             "open_issues": 104,
             "owner": "chiraggude",
             "repo": "awesome-laravel",
-            "stars": 13142,
+            "stars": 13143,
             "topics": [
               "awesome",
               "laravel",
@@ -895,7 +895,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T06:32:02.022Z",
+    "last_updated": "2026-12-02T13:38:51.331Z",
     "original_repository_info": {
       "archived": false,
       "description": "👋 START HERE! A curated list of Laravel Zero libraries, resources and projects",
